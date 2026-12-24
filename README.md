@@ -102,8 +102,6 @@
   <img height="180" src="https://streak-stats.demolab.com?user=youssef6253&theme=radical&hide_border=true" alt="streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/youssef6253/youssef6253/output/snake.svg" alt="contribution snake" />
 </p>
 
 <p align="center"><img width="100%" src="divider.svg" alt="" /></p>
