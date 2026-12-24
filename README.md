@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,100:B026FF&height=230&section=header&text=Hi,%20I'm%20Youssef&fontSize=64&fontColor=ffffff&fontAlignY=38" />
+  <img width="100%" src="banner.svg" alt="Youssef - neon arcade banner" />
 </p>
 
 <p align="center">
