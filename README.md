@@ -6,7 +6,30 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=B026FF&center=true&vCenter=true&width=700&lines=I+build+games%2C+apps+and+tools;Neon+arcade+lover;Always+learning%2C+always+shipping" alt="typing" />
 </p>
 
-## 💻 Languages I Love
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=youssef6253&style=for-the-badge&color=B026FF&label=VISITORS" alt="visitors" />
+</p>
+
+<p align="center"><img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1500&color=00F5FF&center=true&vCenter=true&width=600&height=50&lines=About+Me" alt="About Me" /></p>
+
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="coding" />
+
+```cpp
+struct Youssef {
+    string role  = "Programming student";
+    string loves = "Games, apps & tools";
+    string style = "Neon arcade";
+    bool alwaysLearning = true;
+};
+```
+
+<br clear="both" />
+
+<p align="center"><img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1500&color=B026FF&center=true&vCenter=true&width=600&height=50&lines=Languages+I+Love" alt="Languages I Love" /></p>
 
 <p align="center">
   <img height="38" alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
@@ -31,15 +54,40 @@
   <img height="38" alt="SQL" src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 </p>
 
-## 🚀 Projects
+<p align="center"><img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></p>
 
-| Project | Description | Built with |
-|---|---|---|
-| 🎮 [**Void Striker**](https://github.com/youssef6253/void-striker) | Neon top-down arena shooter | C++ • SFML |
-| 🐍 [**Snake**](https://github.com/youssef6253/snake) | Neon snake game | C++ |
-| 💸 [**Expense Tracker**](https://github.com/youssef6253/expenses-app) | Offline-first expense tracker with Arabic interface | Android |
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1500&color=00F5FF&center=true&vCenter=true&width=600&height=50&lines=My+Projects" alt="My Projects" /></p>
 
-## 🔨 Tools
+<table>
+<tr>
+<td width="50%" align="center">
+<h3>🎮 Void Striker</h3>
+<p>Neon top-down arena shooter<br/>C++ • SFML</p>
+<a href="https://github.com/youssef6253/void-striker"><img src="https://img.shields.io/badge/View_Code-B026FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+</td>
+<td width="50%" align="center">
+<h3>🐍 Neon Snake</h3>
+<p>Classic snake with a neon look<br/>C++</p>
+<a href="https://github.com/youssef6253/snake"><img src="https://img.shields.io/badge/View_Code-B026FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<h3>💸 Expense Tracker</h3>
+<p>Offline-first, Arabic UI, CSV export<br/>Android • Capacitor</p>
+<a href="https://github.com/youssef6253/expenses-app"><img src="https://img.shields.io/badge/View_Code-B026FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+</td>
+<td width="50%" align="center">
+<h3>🧠 Algorithms &amp; Data Structures</h3>
+<p>University coursework<br/>Java</p>
+<a href="https://github.com/youssef6253/ADS2026-02-12"><img src="https://img.shields.io/badge/View_Code-B026FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+</td>
+</tr>
+</table>
+
+<p align="center"><img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1500&color=B026FF&center=true&vCenter=true&width=600&height=50&lines=Tools" alt="Tools" /></p>
 
 <p align="center">
   <img height="38" alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" />
@@ -51,7 +99,24 @@
   <img height="38" alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-## 📫 Contact
+<p align="center"><img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1500&color=00F5FF&center=true&vCenter=true&width=600&height=50&lines=GitHub+Stats" alt="GitHub Stats" /></p>
+
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com?user=youssef6253&theme=radical&hide_border=true" alt="streak" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=youssef6253&theme=redical&hide_border=true&area=true" alt="activity" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/youssef6253/youssef6253/output/snake.svg" alt="contribution snake" />
+</p>
+
+<p align="center"><img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1500&color=B026FF&center=true&vCenter=true&width=600&height=50&lines=Contact" alt="Contact" /></p>
 
 <p align="center">Feel free to open an issue or follow me here on GitHub.</p>
 
