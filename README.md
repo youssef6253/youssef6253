@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=B026FF&center=true&vCenter=true&width=700&lines=I+build+games%2C+apps+and+tools;Neon+arcade+lover;Always+learning%2C+always+shipping" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=B026FF&center=true&vCenter=true&width=700&lines=Cybersecurity+enthusiast;Linux+and+open+source+fan;I+build+apps%2C+games+and+tools;Always+learning%2C+always+shipping" alt="typing" />
 </p>
 
 <p align="center">
@@ -22,6 +22,11 @@
 <a name="about"></a>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1500&color=00F5FF&center=true&vCenter=true&width=600&height=50&lines=About+Me" alt="About Me" /></p>
 
+<p align="center">
+I’m <b>Youssef</b>, a programming student with a big passion for <b>cybersecurity</b>.<br/>
+I like understanding how systems work and how to protect them, and I turn ideas into apps, tools and games.
+</p>
+
 <p align="center"><img width="90%" src="terminal.svg" alt="terminal" /></p>
 
 ```cpp
@@ -38,6 +43,33 @@ struct Developer {
 <p align="center"><img width="100%" src="divider.svg" alt="" /></p>
 
 <a name="languages"></a>
+<p align="center"><img width="100%" src="cyber.svg" alt="Cyber Security" /></p>
+
+<p align="center"><b>🐧 Systems I’m into</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kali,linux,arch,ubuntu,debian,bash,powershell,docker" alt="Kali, Linux, Arch, Ubuntu, Debian, Bash, PowerShell, Docker" />
+</p>
+<p align="center">
+  <img height="34" alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img height="34" alt="BlackArch" src="https://img.shields.io/badge/BlackArch-8B0000?style=for-the-badge&logo=archlinux&logoColor=white" />
+  <img height="34" alt="Parrot OS" src="https://img.shields.io/badge/Parrot%20OS-15E0ED?style=for-the-badge&logo=parrotsecurity&logoColor=black" />
+</p>
+<p align="center"><b>🛡️ Security tools and practice I’m exploring</b></p>
+<p align="center">
+  <img height="34" alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img height="34" alt="Nmap" src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=gnometerminal&logoColor=white" />
+  <img height="34" alt="Burp Suite" src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img height="34" alt="Metasploit" src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+  <img height="34" alt="OWASP" src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+</p>
+<p align="center">
+  <img height="34" alt="Hack The Box" src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" />
+  <img height="34" alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  <img height="34" alt="VirtualBox" src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
+</p>
+
+<p align="center"><img width="100%" src="divider.svg" alt="" /></p>
+
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1500&color=B026FF&center=true&vCenter=true&width=600&height=50&lines=Languages+I+Love" alt="Languages I Love" /></p>
 
 <p align="center"><img width="100%" src="marquee.svg" alt="languages" /></p>
