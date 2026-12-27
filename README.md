@@ -149,7 +149,6 @@ struct Developer {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=youssef6253&bg_color=0D1117&color=00F5FF&line=B026FF&point=FFFFFF&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 <p align="center">
