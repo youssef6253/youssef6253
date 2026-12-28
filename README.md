@@ -149,6 +149,15 @@ struct Developer {
 <p align="center"><a href="https://github.com/youssef6253/ADS2026-02-12"><img src="https://img.shields.io/badge/View_Code-B026FF?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center">
+<h3>🛡️ Password Guard</h3>
+<p><b>Password security tool</b></p>
+<p>Strength score • Secure generator • Common password detection</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /></p>
+<p><a href="https://github.com/youssef6253/password-guard"><img src="https://img.shields.io/badge/View_Code-B026FF?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a></p>
+</td>
+</tr>
 </table>
 
 <p align="center"><img width="100%" src="divider.svg" alt="" /></p>
